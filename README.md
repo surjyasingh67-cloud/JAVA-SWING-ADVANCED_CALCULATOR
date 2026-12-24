@@ -26,6 +26,18 @@ A simple yet advanced GUI-based calculator developed using **Java Swing**. This 
 
 Run the application to see the Advanced Calculator GUI.
 
+⚙️ System Requirements
+
+Before running this project, make sure you have:
+
+1.Java Development Kit (JDK) installed.
+
+2.Git installed (if cloning the repository).
+
+3.Command Prompt or Terminal access.
+
+4.Proper Java PATH configuration.
+
 ## 💻 How to Run
 
 **Step 1: Clone the repository**
