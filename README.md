@@ -26,7 +26,7 @@ A simple yet advanced GUI-based calculator developed using **Java Swing**. This 
 
 Run the application to see the Advanced Calculator GUI.
 
-⚙️ System Requirements
+## ⚙️ SYSTEM REQUIREMENTS
 
 Before running this project, make sure you have:
 
